@@ -12,7 +12,7 @@ regression on the Wisconsin Diagnostic Breast Cancer dataset (scikit-learn).
 - Plotted the model coefficients to see which features matter most
 
 ## Results
-Accuracy: XX% (replace after re-running the notebook)
+Accuracy: 91% 
 
 ## Technologies
 Python, pandas, NumPy, scikit-learn, matplotlib
